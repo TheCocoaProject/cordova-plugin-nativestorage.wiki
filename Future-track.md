@@ -1,6 +1,6 @@
 # How do we see the future for this plugin?
 
-- Support for storing Floats (Numbers in JS). For now only Doubles are supported, which could come with a precision loss, if large numbers are used.
+- We're currently implementing a new API with `getItem`and `setItem`. The old one isn't broken.
 - Windows platform support
 - Encryption
  * Based on passphrase of user
