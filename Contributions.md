@@ -1,7 +1,7 @@
 #Contributions
 # Team members
 ####Gilles Callebaut (Creator)
-Gilles Callebaut is an engineering (Electronics-ICT) student at K.U. Leuven (Belgium). He has a passion about mobile development, and everything that can make live easier.
+Gilles Callebaut is an engineering (Electronics-ICT) student at K.U. Leuven (Belgium). He has a passion about mobile development, and everything that can make life easier.
 
 You can find him via:
  - [LinkedIn](https://be.linkedin.com/in/gilles-callebaut-46a751104)
