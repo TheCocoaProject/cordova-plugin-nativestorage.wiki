@@ -14,7 +14,7 @@ NativeStorage.setItem("reference_to_value",<value>, <encryption-configuration>, 
 
 `<encryption-configuration>` is an object:
 * mode (String) = password/key/none
-* value (String) = password/reference_to_a_key
+* value (String) = password
 
 Examples:
 * storing a value with a password:
@@ -22,7 +22,7 @@ Examples:
 NativeStorage.setItem("reference_to_value",<value>, {mode:"password",value:"NotSoSecretPassword"}, <success-callback>, <error-callback>);
 ```
 
-* storing a value with a key with the reference `"key2_ref"`:
+* storing a value with a key:
 ```javascript
-NativeStorage.setItem("reference_to_value",<value>, {mode:"key",value:"key2_ref"}, <success-callback>, <error-callback>);
+NativeStorage.setItem("reference_to_value",<value>, {mode:"key"}, <success-callback>, <error-callback>);
 ```
