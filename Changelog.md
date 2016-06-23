@@ -1,5 +1,8 @@
 #Changelog
 
+### Addition of ´clear´ method - v2.0.2
+
+### Simpler methods ´getItem´ and ´setItem´ - v2.0.0
 
 ### Fixes and rewiring - v1.1.1
 - Fixed wrong double/boolean behaviour in Android (Strings were being returned)
