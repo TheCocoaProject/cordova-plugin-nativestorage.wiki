@@ -14,3 +14,5 @@ You can find him via:
  - [Twitter](https://twitter.com/jovialark)
 
 # Contributors
+###[Christian Helbig](https://github.com/3h3c)
+- Added Windows support
