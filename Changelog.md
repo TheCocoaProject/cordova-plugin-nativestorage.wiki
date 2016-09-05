@@ -1,4 +1,5 @@
 #Changelog
+### Added support of Windows - v2.1.0
 
 ### Addition of ´clear´ method - v2.0.2
 
