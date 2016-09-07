@@ -14,6 +14,7 @@ Currently supported platforms:
 - Android
 - iOS
 - Browser (for testing purposes)
+- Windows
 
 ## What is Cordova
 [Cordova](https://cordova.apache.org/) is a cross-platform tool focused on building mobile applications. Developers are able to build applications by means of Web standards, i.e. JavaScript, HTML and CSS.
